@@ -1,0 +1,4 @@
+*/*/thin.properties filter=autogen
+codebase/BankRailsServiceJobBuilder/src/main/resources/META-INF/thin.properties filter=autogen
+codebase/BankRailsServiceDmnBuilder/src/main/resources/META-INF/thin.properties filter=autogen
+codebase/BankRailsConfigSvcDmnBuilder/src/main/resources/META-INF/thin.properties filter=autogen
